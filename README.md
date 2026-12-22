@@ -1,5 +1,7 @@
 # Personal Dashboard
 
+Read about this project on my portfolio: [Second Monitor Dashboard](https://samkobuilds.com/projects/second-monitor-dashboard)
+
 An always-on dashboard for a small second monitor (built for a 10.5" 1920×1280 screen), shown through OBS Studio.
 
 ![Dashboard design](Gaming%20Side%20Monitor%20Dashboard-png/Normal.png)
